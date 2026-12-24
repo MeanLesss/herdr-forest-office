@@ -84,6 +84,10 @@ Delete the link `mods\forest-office` and the files `layouts\forest.json` and `la
 | `RECIPE.md` | The brief to build it from scratch, as Herdr asks of shared layouts |
 | `docs\` | Pictures for this page |
 
+## License
+
+[MIT](LICENSE): use it, change it and share it, as long as you keep the copyright notice.
+
 ## Credits
 
 3D rendering uses [three.js](https://threejs.org) (MIT, see `mods/forest-office/app/vendor/LICENSE`).
