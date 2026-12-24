@@ -1,0 +1,2 @@
+{ "place": "none", "title": "Forest office", "palette": [
+  { "title": "Forest office: show the map", "command": "layout.select", "args": { "stack": "stage", "child": "map" }, "words": "forest office map crew" } ] }

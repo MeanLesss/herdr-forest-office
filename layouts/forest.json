@@ -1,0 +1,126 @@
+{
+  "id": "root",
+  "type": "column",
+  "children": [
+    {
+      "id": "bar",
+      "type": "block",
+      "content": {
+        "mod": "forest-office",
+        "props": {
+          "view": "bar"
+        }
+      },
+      "size": {
+        "px": 48
+      },
+      "window_drag": true
+    },
+    {
+      "id": "body",
+      "type": "row",
+      "children": [
+        {
+          "id": "stage",
+          "type": "stack",
+          "children": [
+            {
+              "id": "map",
+              "type": "block",
+              "content": {
+                "mod": "forest-office",
+                "props": {
+                  "view": "map"
+                }
+              }
+            },
+            {
+              "id": "desk",
+              "type": "column",
+              "children": [
+                {
+                  "id": "main",
+                  "type": "block",
+                  "content": {
+                    "tab": "active",
+                    "pane": {
+                      "background": "background",
+                      "border": {
+                        "width": 1,
+                        "color": "border"
+                      },
+                      "focus": {
+                        "width": 1,
+                        "color": "accent"
+                      },
+                      "radius": 10,
+                      "gap": 8,
+                      "lone": true
+                    }
+                  }
+                }
+              ],
+              "padding": 8
+            }
+          ],
+          "active": "map"
+        },
+        {
+          "id": "side",
+          "type": "column",
+          "children": [
+            {
+              "id": "side-bar",
+              "type": "block",
+              "size": {
+                "px": 38
+              },
+              "content": {
+                "mod": "forest-office",
+                "props": {
+                  "view": "side"
+                }
+              }
+            },
+            {
+              "id": "side-screen",
+              "type": "block",
+              "content": {
+                "mod": "forest-office",
+                "props": {
+                  "view": "nothing"
+                }
+              }
+            }
+          ],
+          "size": {
+            "px": 640
+          },
+          "min": 380,
+          "padding": [
+            8,
+            8
+          ],
+          "hidden": true
+        }
+      ],
+      "divider": {
+        "width": 1,
+        "color": "border",
+        "hover": "accent"
+      }
+    }
+  ],
+  "title": "Forest office",
+  "background": "canvas",
+  "terminal_padding": [
+    14,
+    12
+  ],
+  "titlebar": "none",
+  "traffic_lights": [
+    12,
+    16
+  ],
+  "preview": "layouts/forest.png"
+}

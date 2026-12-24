@@ -1,0 +1,7 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/vendor/three.module.js"}}</script>
+<script type="module">
+const fail=(e)=>fetch("/fail",{method:"POST",body:String(e?.stack||e)});
+addEventListener("error",e=>fail(e.error||e.message));addEventListener("unhandledrejection",e=>fail(e.reason));
+const q=new URLSearchParams(location.search);const w=new Set((q.get("what")||"map,crew").split(","));if(q.get("only"))w.only=q.get("only").split(",");
+import("/scene.js").then(m=>m.bake(w)).catch(fail);
+</script>

@@ -1,0 +1,21 @@
+# Herdr puts its own reference here; it is not ours to publish
+gpui-kit.d.ts
+herdr.d.ts
+# Never publish: Herdr's saved state, sign-ins, secrets
+shared.json
+view.json
+window*.json
+installed.json
+data/
+telemetry/
+state/
+profile/
+.env*
+*.pem
+*.key
+*.sock
+*.log
+node_modules/
+
+# Your own folders
+config.json
